@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ATM90E32_Meter") (type "KiCad") (uri "${KIPRJMOD}/ATM90E32_Meter.pretty") (options "") (descr "Project footprints"))
+	(lib (name "Würth") (type "KiCad") (uri "${KIPRJMOD}/library/KiCad_WR-BHD (rev26b)/footprints/Connector_SMD_Wurth.pretty") (options "") (descr ""))
+	(lib (name "Würth_THT") (type "KiCad") (uri "${KIPRJMOD}/library/KiCad_WR-BHD (rev26b)/footprints/Connector_THT_Wurth.pretty") (options "") (descr ""))
+	(lib (name "energiemeter") (type "KiCad") (uri "${KIPRJMOD}/energiemeter.pretty") (options "") (descr ""))
+)

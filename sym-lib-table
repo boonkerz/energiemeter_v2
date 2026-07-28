@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ATM90E32_Meter") (type "KiCad") (uri "${KIPRJMOD}/ATM90E32_Meter.kicad_sym") (options "") (descr "Project-specific custom symbols (ATM90E32AS)"))
+	(lib (name "Würth") (type "KiCad") (uri "${KIPRJMOD}/library/KiCad_WR-BHD (rev26b)/symbols") (options "") (descr ""))
+)
