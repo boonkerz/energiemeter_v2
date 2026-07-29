@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1719228
+D SPT 5/ 5-H-7,5-ZB - Printed circuit board terminal, nominal current: 41 A, rated voltage (III/2): 1000 V, nominal cross section: 6 mm<sup>2</sup>, number of potentials: 5, number of rows: 1, number of positions per row: 5, product range: SPT 5/..-H, pitch: 7.5 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 , color: green, Pin layout: Zigzag pinning W, Solder pin [P]: 4.6 mm, number of solder pins per potential: 2, type of packaging: packed 
+K
+F https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-spt-5-5-h-75-zb-1719228?type=pdf
+$ENDCMP
+#
+#End Doc Library

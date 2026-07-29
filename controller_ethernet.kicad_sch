@@ -3201,7 +3201,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Würth:61202622121"
+		(symbol "energiemeter:61202622121"
 			(pin_names
 				(hide yes)
 			)
@@ -3210,8 +3210,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 12.7 0)
+			(property "Reference" "J1"
+				(at 20.32 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3231,7 +3231,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-BHD_61202622121"
+			(property "Footprint" "Würth_THT:J_Wurth_WR-BHD_61202622121"
 				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9057,7 +9057,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04c36625-41bd-4add-9580-4fea45adca7a")
-		(property "Reference" "#PWR216"
+		(property "Reference" "#PWR066"
 			(at 139.7 264.24 0)
 			(hide yes)
 			(show_name no)
@@ -9116,7 +9116,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR216")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -9133,7 +9133,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06783b39-8464-4ea4-86e5-2a416bffcb54")
-		(property "Reference" "RCLK2"
+		(property "Reference" "RCLK9"
 			(at 247.65 64.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9194,7 +9194,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK2")
+					(reference "RCLK9")
 					(unit 1)
 				)
 			)
@@ -9212,7 +9212,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "071b0600-32dc-43fd-9fe4-358cf08bc331")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR085"
 			(at 285.75 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -9272,7 +9272,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR014")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -9289,7 +9289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ed7c9a3-9712-4bdd-bb23-66748c127c0c")
-		(property "Reference" "#PWR0246"
+		(property "Reference" "#PWR096"
 			(at 298.45 152.654 0)
 			(hide yes)
 			(show_name no)
@@ -9348,7 +9348,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0246")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -9365,7 +9365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10ceab22-2311-4293-9548-b4d83811be5f")
-		(property "Reference" "RBIAS2"
+		(property "Reference" "RBIAS1"
 			(at 67.31 224.79 90)
 			(hide yes)
 			(show_name no)
@@ -9427,7 +9427,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RBIAS2")
+					(reference "RBIAS1")
 					(unit 1)
 				)
 			)
@@ -9444,7 +9444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "127e1bd6-5962-4948-8d6b-8b4c47773030")
-		(property "Reference" "R57"
+		(property "Reference" "R29"
 			(at 101.6 210.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9505,7 +9505,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R57")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -9522,7 +9522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "166fb8ac-1f92-44df-b7fd-c1a47b80ff13")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG08"
 			(at 181.61 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9581,7 +9581,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#FLG06")
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -9598,7 +9598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "174b30da-04d2-407b-a30e-5db5f573d0f9")
-		(property "Reference" "R55"
+		(property "Reference" "R32"
 			(at 101.6 217.678 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9659,7 +9659,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R55")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -9676,7 +9676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e711d5d-d2fc-463e-b166-9ef8cf123675")
-		(property "Reference" "#PWR201"
+		(property "Reference" "#PWR052"
 			(at 36.83 36.322 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9734,7 +9734,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR201")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -9751,7 +9751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "214d0dc2-fe62-4f73-a4c2-62250f4ad167")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR086"
 			(at 281.178 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -9810,7 +9810,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR023")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -9827,7 +9827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25d4b519-6e04-4a78-adc7-69d6ac1f5760")
-		(property "Reference" "R52"
+		(property "Reference" "R27"
 			(at 82.55 221.234 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9888,7 +9888,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R52")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -9906,7 +9906,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26307904-9607-4679-9aa1-c7fb6086fd93")
-		(property "Reference" "C54"
+		(property "Reference" "C20"
 			(at 113.284 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9967,7 +9967,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C54")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -9984,7 +9984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d6c56fd-a474-4b70-aff5-14386a016793")
-		(property "Reference" "RCLK9"
+		(property "Reference" "RCLK3"
 			(at 161.21 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10046,7 +10046,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK9")
+					(reference "RCLK3")
 					(unit 1)
 				)
 			)
@@ -10063,7 +10063,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "325b35e2-7a34-4ecf-9f79-384a2e1dfbb0")
-		(property "Reference" "CBOB2"
+		(property "Reference" "CBOB1"
 			(at 243.92 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -10125,7 +10125,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "CBOB2")
+					(reference "CBOB1")
 					(unit 1)
 				)
 			)
@@ -10142,7 +10142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33e4b5dd-3c0c-419f-9e0d-2e0be8434ffd")
-		(property "Reference" "#PWR0239"
+		(property "Reference" "#PWR067"
 			(at 152.654 170.942 0)
 			(hide yes)
 			(show_name no)
@@ -10201,7 +10201,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0239")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -10218,7 +10218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34ece55e-12fa-4763-ab85-19242ee0295f")
-		(property "Reference" "RMDI5"
+		(property "Reference" "RMDI4"
 			(at 235.03 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10280,7 +10280,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RMDI5")
+					(reference "RMDI4")
 					(unit 1)
 				)
 			)
@@ -10376,7 +10376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d0c3037-358b-4bf9-ab55-c51ddf712332")
-		(property "Reference" "RCLK6"
+		(property "Reference" "RCLK2"
 			(at 118.03 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10438,7 +10438,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK6")
+					(reference "RCLK2")
 					(unit 1)
 				)
 			)
@@ -10455,7 +10455,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ea3921d-9014-466d-ac03-cf8a681bb73e")
-		(property "Reference" "U5"
+		(property "Reference" "U8"
 			(at 139.7 221.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +10585,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "U5")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -10602,7 +10602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f7e80c2-63aa-4bb3-b335-d38dbc1c56ff")
-		(property "Reference" "C42"
+		(property "Reference" "C23"
 			(at 137.16 40.132 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10663,7 +10663,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C42")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -10681,7 +10681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "405ce3ec-3628-4b31-9a27-4f4ad39aa7ae")
-		(property "Reference" "C59"
+		(property "Reference" "C30"
 			(at 189.738 173.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10742,7 +10742,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C59")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -10760,7 +10760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "420a0aa7-a938-46ce-8363-c674c58f5b3c")
-		(property "Reference" "C56"
+		(property "Reference" "C29"
 			(at 166.37 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10821,7 +10821,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C56")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -10838,7 +10838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47ff546c-798b-49a6-b102-bc9022592318")
-		(property "Reference" "R59"
+		(property "Reference" "R33"
 			(at 101.6 220.218 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10899,7 +10899,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R59")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -10916,7 +10916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a649432-17dc-468e-aa31-6633231846df")
-		(property "Reference" "C50"
+		(property "Reference" "C19"
 			(at 109.728 189.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10977,7 +10977,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C50")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -10994,7 +10994,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c164134-6d28-4840-a22d-93963115ea91")
-		(property "Reference" "#PWR0241"
+		(property "Reference" "#PWR097"
 			(at 302.26 227.41 0)
 			(hide yes)
 			(show_name no)
@@ -11053,7 +11053,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0241")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -11070,7 +11070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c7456eb-9364-4d49-9959-2682b5086c1e")
-		(property "Reference" "#PWR0224"
+		(property "Reference" "#PWR070"
 			(at 148.59 52.324 0)
 			(hide yes)
 			(show_name no)
@@ -11129,7 +11129,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0224")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -11146,7 +11146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e9b9296-9391-4ff7-ac47-b2d3977d0627")
-		(property "Reference" "#PWR0232"
+		(property "Reference" "#PWR075"
 			(at 187.452 129.032 0)
 			(hide yes)
 			(show_name no)
@@ -11205,7 +11205,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0232")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -11222,7 +11222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "523f1d03-6ab7-4cf7-bf53-a6ce8b0150d4")
-		(property "Reference" "#PWR221"
+		(property "Reference" "#PWR083"
 			(at 213.106 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11280,7 +11280,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR221")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -11297,7 +11297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5302f985-debe-4bad-95d6-c335cd61e628")
-		(property "Reference" "#PWR217"
+		(property "Reference" "#PWR056"
 			(at 69.596 216.662 0)
 			(hide yes)
 			(show_name no)
@@ -11356,7 +11356,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR217")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -11373,7 +11373,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5885829b-7d27-49da-8fa3-3144ada6dbc8")
-		(property "Reference" "R54"
+		(property "Reference" "R26"
 			(at 77.978 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11434,7 +11434,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R54")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -11451,7 +11451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e0fd6d8-9212-47c1-b859-2580596dff8e")
-		(property "Reference" "C57"
+		(property "Reference" "C27"
 			(at 156.0659 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11512,7 +11512,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C57")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -11529,7 +11529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6177d034-08f2-431a-9d34-9b6f78fe9c82")
-		(property "Reference" "RMDI4"
+		(property "Reference" "RMDI3"
 			(at 227.41 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -11591,7 +11591,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RMDI4")
+					(reference "RMDI3")
 					(unit 1)
 				)
 			)
@@ -11608,7 +11608,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66a0686f-adb5-4119-b909-045eccdc8041")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR089"
 			(at 293.878 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11667,7 +11667,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR024")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -11684,7 +11684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69fc350e-9745-40f9-81e1-051bc4cc576a")
-		(property "Reference" "#PWR0225"
+		(property "Reference" "#PWR087"
 			(at 288.29 111.506 0)
 			(hide yes)
 			(show_name no)
@@ -11743,7 +11743,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0225")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -11760,7 +11760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a1e55bd-73ed-4cf9-acc0-ef88593c6013")
-		(property "Reference" "#PWR0231"
+		(property "Reference" "#PWR061"
 			(at 121.412 94.742 0)
 			(hide yes)
 			(show_name no)
@@ -11819,7 +11819,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0231")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -11836,7 +11836,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e890f54-841a-4ac0-912b-01e378035180")
-		(property "Reference" "#PWR204"
+		(property "Reference" "#PWR069"
 			(at 155.448 56.134 0)
 			(hide yes)
 			(show_name no)
@@ -11895,7 +11895,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR204")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -11980,7 +11980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Würth:61202622121")
+		(lib_id "energiemeter:61202622121")
 		(at 293.37 130.81 90)
 		(unit 1)
 		(body_style 1)
@@ -11991,7 +11991,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "703c4787-6c20-489a-adfc-e78a6c609fd4")
-		(property "Reference" "J1"
+		(property "Reference" "J4"
 			(at 293.37 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12280,7 +12280,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "J1")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -12297,7 +12297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73bf45a3-cb0c-4b5b-946d-fbd93417045e")
-		(property "Reference" "#PWR203"
+		(property "Reference" "#PWR064"
 			(at 132.08 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12355,7 +12355,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR203")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -12372,7 +12372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "756b85db-e957-4fd7-9a55-40427cce7053")
-		(property "Reference" "#PWR220"
+		(property "Reference" "#PWR082"
 			(at 212.09 42.164 0)
 			(hide yes)
 			(show_name no)
@@ -12431,7 +12431,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR220")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -12527,7 +12527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81e1d1eb-dd23-4dab-8576-390e7b6eec77")
-		(property "Reference" "#PWR0229"
+		(property "Reference" "#PWR074"
 			(at 179.07 100.25 0)
 			(hide yes)
 			(show_name no)
@@ -12586,7 +12586,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0229")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -12604,7 +12604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86cba0bf-729d-42d0-84d8-3f197c5e5562")
-		(property "Reference" "#PWR0234"
+		(property "Reference" "#PWR073"
 			(at 174.244 187.198 0)
 			(hide yes)
 			(show_name no)
@@ -12663,7 +12663,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0234")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -12680,7 +12680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8886f8d5-b968-4621-adf7-fd53b45dddc2")
-		(property "Reference" "RBIAS1"
+		(property "Reference" "RBIAS2"
 			(at 198.12 226.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12741,7 +12741,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RBIAS1")
+					(reference "RBIAS2")
 					(unit 1)
 				)
 			)
@@ -12758,7 +12758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89cdde28-372d-4be3-95f9-f3e9f1a50404")
-		(property "Reference" "#PWR0243"
+		(property "Reference" "#PWR093"
 			(at 298.45 139.954 0)
 			(hide yes)
 			(show_name no)
@@ -12817,7 +12817,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0243")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -12834,7 +12834,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93fae5a1-7053-48ac-9097-e6d1ab17f273")
-		(property "Reference" "#PWR0227"
+		(property "Reference" "#PWR090"
 			(at 298.45 127.254 0)
 			(hide yes)
 			(show_name no)
@@ -12893,7 +12893,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0227")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -12910,7 +12910,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "951351c1-396c-44e0-80dc-41f7bb45f9ce")
-		(property "Reference" "R56"
+		(property "Reference" "R30"
 			(at 101.6 212.598 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12971,7 +12971,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R56")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -13071,7 +13071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d2d6f81-6ec9-4fc8-ac54-bef0ab737ef1")
-		(property "Reference" "#PWR208"
+		(property "Reference" "#PWR060"
 			(at 102.87 180.42 0)
 			(hide yes)
 			(show_name no)
@@ -13130,7 +13130,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR208")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -13147,7 +13147,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1bc8aeb-df82-4437-8718-455bd6db5942")
-		(property "Reference" "#PWR0240"
+		(property "Reference" "#PWR084"
 			(at 248.92 228.68 0)
 			(hide yes)
 			(show_name no)
@@ -13206,7 +13206,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0240")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -13223,7 +13223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1cee631-ca9d-4b95-b040-5d1586fbdb5a")
-		(property "Reference" "R60"
+		(property "Reference" "R34"
 			(at 101.6 225.298 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13284,7 +13284,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R60")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -13301,7 +13301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2d1b1cd-0b3b-41de-8811-2040391d973d")
-		(property "Reference" "R40"
+		(property "Reference" "R25"
 			(at 74.93 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13362,7 +13362,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R40")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -13379,7 +13379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4b56108-2fc9-4bce-aa77-5e58be91dfe4")
-		(property "Reference" "#PWR0230"
+		(property "Reference" "#PWR059"
 			(at 108.712 94.742 0)
 			(hide yes)
 			(show_name no)
@@ -13438,7 +13438,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0230")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -13455,7 +13455,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4e37c26-2ca5-432c-b811-b41f499364ec")
-		(property "Reference" "#PWR0242"
+		(property "Reference" "#PWR092"
 			(at 298.45 137.414 0)
 			(hide yes)
 			(show_name no)
@@ -13514,7 +13514,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0242")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -13531,7 +13531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9b2ad4f-172a-4768-bbbf-9890f19fc24c")
-		(property "Reference" "#PWR205"
+		(property "Reference" "#PWR065"
 			(at 137.668 144.526 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13589,7 +13589,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR205")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -13606,7 +13606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaaab102-26d9-4f2a-9250-8974b1e526b6")
-		(property "Reference" "C55"
+		(property "Reference" "C28"
 			(at 155.448 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13667,7 +13667,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C55")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -13684,7 +13684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab95e79f-f054-4005-8c25-446585c1b917")
-		(property "Reference" "J20"
+		(property "Reference" "J3"
 			(at 273.05 213.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13778,7 +13778,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "J20")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -13795,7 +13795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "acb99f30-be13-4a16-b3cf-32851d8bb454")
-		(property "Reference" "J30"
+		(property "Reference" "J5"
 			(at 364.49 174.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13869,7 +13869,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "J30")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -13886,7 +13886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ade044ce-1f72-4c41-8add-9f5fa5629ffa")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR058"
 			(at 87.63 238.84 0)
 			(hide yes)
 			(show_name no)
@@ -13945,7 +13945,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0218")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -13962,7 +13962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0309a81-1ee6-4a32-b595-c6c56b91b0b6")
-		(property "Reference" "#PWR219"
+		(property "Reference" "#PWR081"
 			(at 201.93 233.76 0)
 			(hide yes)
 			(show_name no)
@@ -14021,7 +14021,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR219")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -14038,7 +14038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b228a781-dea1-4841-b24b-a2c79cdca2d8")
-		(property "Reference" "R58"
+		(property "Reference" "R31"
 			(at 101.6 215.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14099,7 +14099,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R58")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -14116,7 +14116,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b29e20eb-11e3-49eb-ab93-ad3f8364fe17")
-		(property "Reference" "#PWR0238"
+		(property "Reference" "#PWR068"
 			(at 141.986 187.198 0)
 			(hide yes)
 			(show_name no)
@@ -14175,7 +14175,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0238")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -14192,7 +14192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b32582a6-b33d-446d-a413-9818ee20dcc7")
-		(property "Reference" "C41"
+		(property "Reference" "C18"
 			(at 80.09 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14253,7 +14253,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C41")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -14270,7 +14270,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4c0a04b-c5ed-4241-91cd-fc37ccd1d14c")
-		(property "Reference" "#PWR206"
+		(property "Reference" "#PWR054"
 			(at 67.31 49.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14328,7 +14328,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR206")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -14345,7 +14345,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5adccd2-c89a-43b2-a384-515516a7fce3")
-		(property "Reference" "C61"
+		(property "Reference" "C25"
 			(at 144.6359 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14406,7 +14406,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C61")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -14423,7 +14423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5addc68-19a4-4dfe-854c-faadbf49963a")
-		(property "Reference" "#PWR0245"
+		(property "Reference" "#PWR095"
 			(at 298.45 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -14482,7 +14482,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0245")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -14499,7 +14499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baaa8ed8-c6b6-4d11-bfb9-c529b5b1d537")
-		(property "Reference" "RCLK7"
+		(property "Reference" "RCLK5"
 			(at 184.07 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14561,7 +14561,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK7")
+					(reference "RCLK5")
 					(unit 1)
 				)
 			)
@@ -14663,7 +14663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd15e160-ebb1-403a-a528-9b2a062559c7")
-		(property "Reference" "C53"
+		(property "Reference" "C22"
 			(at 123.444 170.434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14724,7 +14724,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C53")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -14741,7 +14741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf6cea81-bb8b-4e19-b923-7c3a40723eb7")
-		(property "Reference" "C40"
+		(property "Reference" "C24"
 			(at 137.16 46.482 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14802,7 +14802,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C40")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -14819,7 +14819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c39e3edc-7b68-435a-8403-70593555d331")
-		(property "Reference" "RMDI7"
+		(property "Reference" "RMDI1"
 			(at 157.56 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -14881,7 +14881,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RMDI7")
+					(reference "RMDI1")
 					(unit 1)
 				)
 			)
@@ -14898,7 +14898,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c436b909-6468-4e96-831b-eda5a6be72a4")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR055"
 			(at 69.85 215.98 0)
 			(hide yes)
 			(show_name no)
@@ -14957,7 +14957,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0210")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -14975,7 +14975,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c62d8c99-7768-4e59-ab5e-97b3fe90250c")
-		(property "Reference" "#PWR0237"
+		(property "Reference" "#PWR077"
 			(at 198.374 187.198 0)
 			(hide yes)
 			(show_name no)
@@ -15034,7 +15034,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0237")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -15051,7 +15051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9b0c441-5542-4698-83cf-b74b6a15611a")
-		(property "Reference" "#PWR0233"
+		(property "Reference" "#PWR091"
 			(at 298.45 134.874 0)
 			(hide yes)
 			(show_name no)
@@ -15110,7 +15110,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0233")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -15127,7 +15127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc8ea1e0-4d24-4b3d-b267-1863a3379a03")
-		(property "Reference" "RMDI6"
+		(property "Reference" "RMDI5"
 			(at 241.38 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -15189,7 +15189,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RMDI6")
+					(reference "RMDI5")
 					(unit 1)
 				)
 			)
@@ -15206,7 +15206,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d62df8b8-b667-43b8-94a8-f693326b4005")
-		(property "Reference" "C43"
+		(property "Reference" "C31"
 			(at 208.28 45.212 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15267,7 +15267,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C43")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -15362,7 +15362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc4cc02e-c792-4b9f-b13f-ed0bf5c96da5")
-		(property "Reference" "#PWR0228"
+		(property "Reference" "#PWR076"
 			(at 197.612 73.152 0)
 			(hide yes)
 			(show_name no)
@@ -15421,7 +15421,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0228")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -15438,7 +15438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc5cc54a-7857-42f2-bdfe-5cf8ff846f55")
-		(property "Reference" "R53"
+		(property "Reference" "R28"
 			(at 84.074 240.538 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15499,7 +15499,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "R53")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -15516,7 +15516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd687e7d-6600-4d9d-a36b-bf32c2770573")
-		(property "Reference" "#PWR207"
+		(property "Reference" "#PWR057"
 			(at 72.136 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -15575,7 +15575,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR207")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -15592,7 +15592,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de676cfd-76c5-4f79-a27e-cf13ce3b88b4")
-		(property "Reference" "RCLK5"
+		(property "Reference" "RCLK1"
 			(at 105.33 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -15654,7 +15654,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK5")
+					(reference "RCLK1")
 					(unit 1)
 				)
 			)
@@ -15671,7 +15671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "deba6705-3708-4fcc-954b-12cf6e67f15a")
-		(property "Reference" "C58"
+		(property "Reference" "C21"
 			(at 118.618 189.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15732,7 +15732,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C58")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -15749,7 +15749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df1266fd-604e-477e-8d41-9d08091c3e4f")
-		(property "Reference" "RCLK8"
+		(property "Reference" "RCLK7"
 			(at 206.93 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -15811,7 +15811,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK8")
+					(reference "RCLK7")
 					(unit 1)
 				)
 			)
@@ -15828,7 +15828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e04b5e24-2d44-4dc8-b949-4b572182f4b7")
-		(property "Reference" "#PWR202"
+		(property "Reference" "#PWR053"
 			(at 36.576 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15886,7 +15886,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR202")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -15903,7 +15903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1c933af-e594-4f92-8881-c65bcc0b838f")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR079"
 			(at 207.518 47.244 0)
 			(hide yes)
 			(show_name no)
@@ -15962,7 +15962,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0212")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -15979,7 +15979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6c3e487-d799-4119-a51c-2fabc93e4235")
-		(property "Reference" "C60"
+		(property "Reference" "C26"
 			(at 144.78 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16040,7 +16040,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "C60")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -16058,7 +16058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7a257f9-211b-436e-b5af-4654c41299cb")
-		(property "Reference" "#PWR0222"
+		(property "Reference" "#PWR078"
 			(at 196.85 166.45 0)
 			(hide yes)
 			(show_name no)
@@ -16117,7 +16117,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0222")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -16134,7 +16134,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7f131b7-8e39-4776-bcb9-382e4042d71a")
-		(property "Reference" "#PWR0244"
+		(property "Reference" "#PWR094"
 			(at 298.45 142.494 0)
 			(hide yes)
 			(show_name no)
@@ -16193,7 +16193,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0244")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -16210,7 +16210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eae721a7-b20d-4a08-9e0b-57222039e960")
-		(property "Reference" "RCLK3"
+		(property "Reference" "RCLK6"
 			(at 194.23 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -16272,7 +16272,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK3")
+					(reference "RCLK6")
 					(unit 1)
 				)
 			)
@@ -16289,7 +16289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecaec6e9-bea5-4d1d-8e71-ad63f56d9adb")
-		(property "Reference" "#PWR0226"
+		(property "Reference" "#PWR088"
 			(at 288.29 119.126 0)
 			(hide yes)
 			(show_name no)
@@ -16348,7 +16348,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0226")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -16365,7 +16365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eec0fb97-ed10-4863-83a4-afe8eeca13de")
-		(property "Reference" "#PWR0235"
+		(property "Reference" "#PWR072"
 			(at 153.416 187.198 0)
 			(hide yes)
 			(show_name no)
@@ -16424,7 +16424,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0235")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -16441,7 +16441,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f31b9ab3-75ee-4e10-b1ca-80373ae4e2e4")
-		(property "Reference" "#PWR211"
+		(property "Reference" "#PWR062"
 			(at 107.696 194.818 0)
 			(hide yes)
 			(show_name no)
@@ -16500,7 +16500,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR211")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -16517,7 +16517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f31c0da5-161a-4e3f-ae37-0e977c1aa4df")
-		(property "Reference" "#PWR0223"
+		(property "Reference" "#PWR080"
 			(at 195.326 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16576,7 +16576,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0223")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -16593,7 +16593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8bb069c-08de-44d2-a806-777078edbb72")
-		(property "Reference" "U4"
+		(property "Reference" "U7"
 			(at 132.08 90.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16756,7 +16756,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "U4")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -16773,7 +16773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f919aefe-2f9d-457c-8c55-9dcd0c6d0ebb")
-		(property "Reference" "RCLK1"
+		(property "Reference" "RCLK8"
 			(at 247.65 44.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16834,7 +16834,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "RCLK1")
+					(reference "RCLK8")
 					(unit 1)
 				)
 			)
@@ -16851,7 +16851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd1f5e24-290d-48d6-b260-2d113cf872ac")
-		(property "Reference" "#PWR0236"
+		(property "Reference" "#PWR071"
 			(at 164.084 170.942 0)
 			(hide yes)
 			(show_name no)
@@ -16910,7 +16910,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR0236")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -16928,7 +16928,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd9a36f7-324b-43d1-a88d-32f2238aa37e")
-		(property "Reference" "#PWR209"
+		(property "Reference" "#PWR063"
 			(at 120.65 172.8 0)
 			(hide yes)
 			(show_name no)
@@ -16987,7 +16987,7 @@
 		(instances
 			(project "atm90e32_meter"
 				(path "/a0000000-0000-0000-0000-000000000001/a0000000-0000-0000-0000-0000000000f3"
-					(reference "#PWR209")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)

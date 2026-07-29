@@ -511,14 +511,38 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "MAINS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.5,
+        "tuning_profile": ""
       }
     ],
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+3V3": "rgb(255, 163, 24)",
+      "+5V": "rgb(255, 85, 65)"
+    },
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "MAINS",
+        "pattern": ".*/(L[1-3]|N)$"
+      },
+      {
+        "netclass": "MAINS",
+        "pattern": ".*/(L[1-3]_TFUSED)$"
+      },
+      {
+        "netclass": "MAINS",
+        "pattern": ".*/(L[1-3]_FUSED)$"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -526,6 +550,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -648,7 +673,7 @@
         "uuid": "a0000000-0000-0000-0000-000000000001"
       }
     ],
-    "used_designators": "U2C_V18A1-2,U2CY_B1,RBIAS1-2,CF2-16,R12-33,R53-60,U3C_V18A1,T2-3,U3C_V18B1,Y2,J1-2,J12-16,CBOB1-2,U2CY_A1,U2C_DVDD1-2,C5,C13-23,C42-43,C54-61,#PWR7,#PWR9-16,#PWR19-24,#PWR104-106,#PWR109-112,#PWR114-117,#PWR119-121,#PWR123-133,#PWR210,#PWR212-213,#PWR218,#PWR222-247,RB7-18,U2C_AVDD1-2,NT1,U2C_V18B1-2,U3,RCLK3-9,#FLG4-12,U3CY_B1,RLEDJ2B1-2,FB1,RMDI4-7,F3-4,RLEDJ1B1,UF3,RF3-22,U3CY_A1,U3C_AVDD1,U3C_DVDD1",
+    "used_designators": "CF1-16,U3C_DVDD1,U3C_AVDD1,U3CY_A1,RF1-22,PS1,UF1-3,T1-3,Y1-3,U3C_V18B1,U3C_V18A1,RBIAS1-2,U2CY_B1,U2C_V18A1-2,J1-5,J12-16,CBOB1-2,U2CY_A1,C1-31,C42-43,C54-61,U2C_DVDD1-2,#PWR1-97,#PWR104-106,#PWR109-112,#PWR114-117,#PWR119-121,#PWR123-133,#PWR210,#PWR212-213,#PWR218,#PWR222-247,RB1-18,U2C_AVDD1-2,NT1,U2C_V18B1-2,U1-8,RCLK1-9,#FLG1-12,U3CY_B1,RLEDJ2B1-2,FB1,R1-34,R53-60,L1,RV1,RMDI1-7,F1-4,RLEDJ1B1",
     "variants": []
   },
   "sheets": [
